@@ -319,8 +319,12 @@
       margin: 0;
     }
     :global(figure:has(> blockquote) > figcaption) {
+      margin-block-start: 0.6em;
       text-align: right;
       font-size: 0.85em;
+    }
+    :global(figure:has(> blockquote) > figcaption::before) {
+      content: '—\00a0';
     }
   }
 
