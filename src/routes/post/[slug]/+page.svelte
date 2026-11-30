@@ -324,7 +324,7 @@
       font-size: 0.85em;
     }
     :global(figure:has(> blockquote) > figcaption::before) {
-      content: '—\00a0';
+      content: '——\00a0';
     }
   }
 
