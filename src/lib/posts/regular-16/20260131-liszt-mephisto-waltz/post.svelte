@@ -11,7 +11,7 @@
     ogpTitleLines: ['メフィスト・ワルツ第1番', '「村の居酒屋での踊り」'],
     composerSlug: 'liszt',
     concertSlug: 'regular-16',
-    // youTubeVideoIds: ['●'],
+    youTubeVideoIds: ['J_mE-Jv7CFU'],
     tags: ['曲目解説', '第16回定期', 'リスト']
   };
 </script>
