@@ -59,7 +59,9 @@
 </p>
 
 <Footnote>
-  ※参考：曲目解説「<a href={resolve('/post/[slug]', { slug: '20221129-don-giovanni' })}
+  ※参考：曲目解説「<a
+    class="related-article-link"
+    href={resolve('/post/[slug]', { slug: '20221129-don-giovanni' })}
     >モーツァルト／歌劇『ドン・ジョヴァンニ』K. 527：序曲</a
   >」
 </Footnote>
@@ -135,3 +137,10 @@
     <UrlLink url="https://www.jaxsymphony.org/mozart-defiance-program-notes/" />)
   </li>
 </Reference>
+
+<style>
+  .related-article-link {
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+</style>
