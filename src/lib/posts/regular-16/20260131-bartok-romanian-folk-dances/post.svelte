@@ -14,7 +14,7 @@
     title: 'ルーマニア民俗舞曲',
     composerSlug: 'bartok',
     concertSlug: 'regular-16',
-    // youTubeVideoIds: ['●'],
+    youTubeVideoIds: ['ciyxUKn8EI0'],
     tags: ['曲目解説', '第16回定期', 'バルトーク']
   };
 </script>
