@@ -13,5 +13,9 @@ jobs:
         with:
           node-version-file: './.node-version'
       - run: npm ci
+      - name: Diagnose exact Prettier changes
+        run: |
+          npx --no-install prettier --write src/lib/posts/regular-18/20261130-sibelius-symphony-no-{1,2}/post.svelte
+          git diff -- src/lib/posts/regular-18/20261130-sibelius-symphony-no-{1,2}/post.svelte
       - run: npm run precommit
       - run: npm run build
