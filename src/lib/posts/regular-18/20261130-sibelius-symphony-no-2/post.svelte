@@ -1,7 +1,9 @@
 <script lang="ts" module>
+  import { resolve } from '$app/paths';
   import type { Metadata } from '$lib/posts/index.ts';
   import Author from '$lib/component/post/Author.svelte';
   import Figure from '$lib/component/post/Figure.svelte';
+  import Footnote from '$lib/component/post/Footnote.svelte';
   import Reference from '$lib/component/post/Reference.svelte';
   import UrlLink from '$lib/component/post/UrlLink.svelte';
 
@@ -53,8 +55,14 @@
 <Figure src={image3} caption="譜例3" maxHeightPx={96} />
 
 <p>
-  この楽章には、死と救済、あるいは破壊と再生という対比を読み取る手がかりがある。1901年2月に書かれたスケッチには、ドン・ファンが死神と対峙する場面を思わせる記述と、第1主題となるニ短調の旋律が書き留められている。またその2ヶ月後のスケッチには「Christus（キリスト）」と記された旋律が残され、これは第2主題の元となっている。前者は死や破滅を、後者は生と復活を象徴していると考えることもできる。第1番と同じく、構想の段階では文学的なイメージが作曲家のなかにあったことがうかがえる。しかし、完成した楽章に標題は記されず、二つの旋律は物語の登場人物としてではなく、対照的な性格を持つ主題として置かれている。
+  この楽章には、死と救済、あるいは破壊と再生という対比を読み取る手がかりがある。1901年2月に書かれたスケッチには、ドン・ファンが死神と対峙する場面（※）を思わせる記述と、第1主題となるニ短調の旋律が書き留められている。またその2ヶ月後のスケッチには「Christus（キリスト）」と記された旋律が残され、これは第2主題の元となっている。前者は死や破滅を、後者は生と復活を象徴していると考えることもできる。第1番と同じく、構想の段階では文学的なイメージが作曲家のなかにあったことがうかがえる。しかし、完成した楽章に標題は記されず、二つの旋律は物語の登場人物としてではなく、対照的な性格を持つ主題として置かれている。
 </p>
+
+<Footnote>
+  ※参考：曲目解説「<a href={resolve('/post/[slug]', { slug: '20221129-don-giovanni' })}
+    >モーツァルト／歌劇『ドン・ジョヴァンニ』K. 527：序曲</a
+  >」
+</Footnote>
 
 <p>
   二つの主題は対立し、交錯しながら進み、最後には明確な決着をつけないまま、二つのピッツィカートの音によって終わる。この終わり方は、第1番の第1楽章と終楽章に見られたものと同様の手法である。
