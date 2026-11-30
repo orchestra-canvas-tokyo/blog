@@ -9,7 +9,7 @@
     title: '交響詩《死の舞踏》作品40',
     composerSlug: 'saintSaens',
     concertSlug: 'regular-16',
-    // youTubeVideoIds: ['●'],
+    youTubeVideoIds: ['ULtQS1U7CU0'],
     tags: ['曲目解説', '第16回定期', 'サン＝サーンス']
   };
 </script>
