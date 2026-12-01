@@ -60,6 +60,8 @@ npm scriptとは、npmで設定できる開発時向けのエイリアス、ス�
 
 ## 日々のメンテナンス
 
+更新依頼の参照資料、編集範囲、確認、PRの標準手順は[ブログ更新手順](docs/operations/content-updates.md)を参照してください。
+
 ### 曲目解説の作成
 
 ```shell
