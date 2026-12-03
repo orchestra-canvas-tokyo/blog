@@ -15,4 +15,4 @@ Codex entry point for the OCT blog repository.
 - Keep edits limited to the requested content and necessary metadata or assets.
 - Preserve the existing article templates and conventions. Ask for a decision when authoritative sources disagree or a publication/rightsholder status is unclear.
 - Run the repository CI checks appropriate to the change and describe the result in the pull request.
-- Keep production publication separate: changes to `main` do not by themselves authorize or perform a production release.
+- Follow the [merge and production release procedure](docs/operations/content-updates.md#5-マージと本番公開). Obtain approval from an authorized human for the scope you will merge or publish. Production publication requires explicit approval.

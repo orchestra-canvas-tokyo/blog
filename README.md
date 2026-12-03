@@ -22,7 +22,7 @@
 その他、各コミットやブランチに対するプレビューURLが発行されます。
 詳細は[Cloudflare ダッシュボード](https://dash.cloudflare.com/940baf35dc60e6a39b351d032b853543/pages/view/blog)を参照。
 
-本番へ反映する際は、`main` から `production` へのリリース用PRを手動で作成し、内容を確認してマージします。
+本番への反映は `main` から `production` へのリリースPRで行います。公開の承認範囲とリリースの進め方は[マージと本番公開](docs/operations/content-updates.md#5-マージと本番公開)を参照してください。
 
 ## 開発環境の構築
 
