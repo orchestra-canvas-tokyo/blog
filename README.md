@@ -22,7 +22,7 @@
 その他、各コミットやブランチに対するプレビューURLが発行されます。
 詳細は[Cloudflare ダッシュボード](https://dash.cloudflare.com/940baf35dc60e6a39b351d032b853543/pages/view/blog)を参照。
 
-本番へ反映する際は、`main` から `production` へのリリース用PRを手動で作成し、内容を確認してマージします。
+本番への反映は `main` から `production` へのリリースPRで行います。公開の承認範囲とリリースの進め方は[マージと本番公開](docs/operations/content-updates.md#5-マージと本番公開)を参照してください。
 
 ## 開発環境の構築
 
@@ -59,6 +59,8 @@ npm scriptとは、npmで設定できる開発時向けのエイリアス、ス�
 > `npm run dev -- --open`、`npm run preview -- --open`と実行することで、開発環境の起動後にページを自動で開くようにできます。
 
 ## 日々のメンテナンス
+
+更新依頼の参照資料、編集範囲、確認、PRの標準手順は[ブログ更新手順](docs/operations/content-updates.md)を参照してください。
 
 ### 曲目解説の作成
 
