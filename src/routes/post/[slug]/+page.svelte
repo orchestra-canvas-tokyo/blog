@@ -293,20 +293,12 @@
     }
 
     :global(blockquote) {
-      margin-top: calc(var(--spacing-unit) * 12);
-      margin-bottom: calc(var(--spacing-unit) * 12);
+      inline-size: fit-content;
+      max-inline-size: min(42em, calc(100% - 2em));
+      margin: calc(var(--spacing-unit) * 12) auto;
       font-style: italic;
-      text-indent: 1em;
-    }
-    :global(blockquote h4) {
+      text-align: start;
       text-indent: 0;
-    }
-
-    @media (max-width: 576px) {
-      :global(blockquote) {
-        margin-right: 1em;
-        margin-left: 1em;
-      }
     }
 
     :global(li:not(li:last-child)) {
@@ -316,15 +308,23 @@
     /* 引用元が示されている引用に対するスタイル
 		figure	-> blockquote
 				-> figcaption */
-    :global(figure:has(blockquote)) {
-      margin: calc(var(--spacing-unit) * 12) 1em;
+    :global(figure:has(> blockquote)) {
+      inline-size: fit-content;
+      max-inline-size: min(42em, calc(100% - 2em));
+      margin: calc(var(--spacing-unit) * 12) auto;
     }
-    :global(figure blockquote) {
-      margin: initial;
+    :global(figure > blockquote) {
+      inline-size: auto;
+      max-inline-size: 100%;
+      margin: 0;
     }
-    :global(figure:has(blockquote) > figcaption) {
+    :global(figure:has(> blockquote) > figcaption) {
+      margin-block-start: 0.6em;
       text-align: right;
       font-size: 0.85em;
+    }
+    :global(figure:has(> blockquote) > figcaption::before) {
+      content: '——\00a0';
     }
   }
 
