@@ -13,8 +13,6 @@
   import image6 from './figure-6.png';
   import image7 from './figure-7.png';
   import image8 from './figure-8.png';
-  import image9 from './taiga-1.jpg';
-  import image10 from './taiga-2.jpg';
 
   export const metadata: Metadata = {
     published: true,
@@ -129,10 +127,6 @@
 <p>
   交響曲第1番は、2つの静かなピッツィカートで幕を閉じる。その余韻の向こうには澄み切った空がある。青いレールの向こうに見たフィンランドの蒼穹。その広がりを、私は続く交響曲第2番にも聴く。
 </p>
-
-<Figure src={image9} />
-
-<Figure src={image10} caption="Taiga（筆者が撮影）" />
 
 <Author>田畑佑宜</Author>
 
