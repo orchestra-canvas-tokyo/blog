@@ -43,7 +43,7 @@ npm run add:program-note  # 新しいプログラムノート（演奏会記事�
 
 ### ディレクトリ構造
 
-- `/src/lib/posts/` - 演奏会ごとのコンテンツ（regular-1〜regular-13）
+- `/src/lib/posts/` - 演奏会ごとのコンテンツ（regular-<公演番号>）
   - 各演奏会ディレクトリに `index.ts` と画像ファイル（WebP/PNG）を配置
   - `index.ts` でメタデータ（タイトル、日付、タグ等）とコンテンツを定義
 
@@ -63,7 +63,7 @@ npm run add:program-note  # 新しいプログラムノート（演奏会記事�
 
 1. **記事の追加**:
    - `npm run add:program-note` でHygenテンプレートから生成
-   - `/src/lib/posts/posts.ts` に新しい記事をインポート・追加
+   - `/src/lib/posts/index.ts` に新しい記事をインポート・追加
 
 2. **型定義**:
    - `Post` 型が `/src/lib/posts/type.ts` で定義

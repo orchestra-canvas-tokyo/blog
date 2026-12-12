@@ -18,7 +18,7 @@
     ogpMainTitleLine: 1,
     composerSlug: 'bernstein',
     concertSlug: 'regular-16',
-    // youTubeVideoIds: [''],
+    youTubeVideoIds: ['nziLYW7cqHA'],
     tags: ['曲目解説', '第16回定期', 'バーンスタイン']
   };
 </script>

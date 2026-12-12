@@ -22,8 +22,7 @@
 その他、各コミットやブランチに対するプレビューURLが発行されます。
 詳細は[Cloudflare ダッシュボード](https://dash.cloudflare.com/940baf35dc60e6a39b351d032b853543/pages/view/blog)を参照。
 
-`main`ブランチに push されると、GitHub Actions によって `main` から `production` への production release 用PRが自動作成されます。
-すでに open な release PR がある場合は新規作成せず、そのPRに `main` の更新が継続して反映されます。
+本番への反映は `main` から `production` へのリリースPRで行います。公開の承認範囲とリリースの進め方は[マージと本番公開](docs/operations/content-updates.md#5-マージと本番公開)を参照してください。
 
 ## 開発環境の構築
 
@@ -60,6 +59,8 @@ npm scriptとは、npmで設定できる開発時向けのエイリアス、ス�
 > `npm run dev -- --open`、`npm run preview -- --open`と実行することで、開発環境の起動後にページを自動で開くようにできます。
 
 ## 日々のメンテナンス
+
+更新依頼の参照資料、編集範囲、確認、PRの標準手順は[ブログ更新手順](docs/operations/content-updates.md)を参照してください。
 
 ### 曲目解説の作成
 
