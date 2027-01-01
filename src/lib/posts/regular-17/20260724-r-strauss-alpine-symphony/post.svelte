@@ -20,6 +20,7 @@
     title: 'アルプス交響曲 作品64',
     composerSlug: 'rStrauss',
     concertSlug: 'regular-17',
+    youTubeVideoIds: ['K7yfL2YN-dk'],
     tags: ['曲目解説', '第17回定期', 'R.シュトラウス']
   };
 </script>

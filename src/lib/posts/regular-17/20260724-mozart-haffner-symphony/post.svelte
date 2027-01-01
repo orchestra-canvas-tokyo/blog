@@ -9,6 +9,7 @@
     ogpTitleLines: ['交響曲第35番', '『ハフナー』'],
     composerSlug: 'mozart',
     concertSlug: 'regular-17',
+    youTubeVideoIds: ['9DjKf8JtrYk'],
     tags: ['曲目解説', '第17回定期', 'モーツァルト']
   };
 </script>
